@@ -7,8 +7,7 @@
 ## 🌸 About Me  
 
 <p>
-    <span style="font-size: 0.9em;">🌱 <strong>Junior Developer</strong> - Always learning and growing</span><br>
-    <span style="font-size: 0.9em;">🎯 Turning coffee into code, one commit at a time</span><br>
+    <span style="font-size: 0.9em;">🌱 <strong>Software Developer</strong> - Always learning and growing</span><br>
     <span style="font-size: 0.9em;">🐱‍💻 Currently diving deep into <strong>AI, DataScience</strong> and <strong>DevOps</strong></span><br>
 </p>
 
